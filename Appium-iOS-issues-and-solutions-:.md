@@ -43,3 +43,10 @@ exports.ios91 =
 };
 
 Refer this : https://github.com/appium/appium/issues/6377
+
+### Issue 3 : App crashing multiple times on launching the Appium server
+
+Reference link for solution :
+1. github.com/appium/appium-desktop/issues/308
+2. github.com/appium/appium-desktop/issues/536 [added this line to capabilities "forceMjsonwp = true"
+This forces it to use an MJSONWP session so that it will be compatible with Appium Desktop.] - But did not work
