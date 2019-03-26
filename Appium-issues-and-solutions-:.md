@@ -7,12 +7,7 @@ Update the Driver
 **Solution 2:**
 - Try with the latest .iPA or .APP file
 
-
 **Solution 3:**
-- Alway try with the latest build
-
-
-**Solution 4:**
 
 Step 1: In Xcode: Preferences -> Derived Data. Then remove all folder inside that folder. 
 
