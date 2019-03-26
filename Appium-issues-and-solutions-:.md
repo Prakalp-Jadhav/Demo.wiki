@@ -18,7 +18,7 @@ Step 3: Re-open workspace and Build app to simulator. 
 Step 4: Quit all Xcode and Simulator, run Appium and edit again key app of Capabilities, and place it correct with your new new yourApp.app path.
 
 ### Issue 2 : Can't launch my own app with Appium
-**Solution : **
+**Solution :**
 
 
 Add these capabilities : 
@@ -39,4 +39,5 @@ exports.ios91 =
   deviceName: 'iPhone 5',
 
   app: undefined // will be set later
+
 };
