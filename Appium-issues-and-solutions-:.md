@@ -20,12 +20,19 @@ Step 4: Quit all Xcode and Simulator, run Appium and edit again key app of Ca
 ### Issue 2 : Can't launch my own app with Appium
 Solution : 
 
+
 Trying to run my app on an iPhone 5 Simulator:
 exports.ios91 = {
+
   browserName: '',
+
   'appium-version': '1.3',
+
   platformName: 'iOS',
+
   platformVersion: '9.1',
+
   deviceName: 'iPhone 5',
+
   app: undefined // will be set later
 };
