@@ -1,4 +1,4 @@
-### # Issue 1 : Failed to create WDA session. Retrying
+### Issue 1 : Failed to create WDA session. Retrying
 **Solution 1:**
 
 Update the Driver 
@@ -16,3 +16,5 @@ Step 2: Clean Xcode (Command + Shift + K), then Quit Xcode. 
 Step 3: Re-open workspace and Build app to simulator. 
 
 Step 4: Quit all Xcode and Simulator, run Appium and edit again key app of Capabilities, and place it correct with your new new yourApp.app path.
+
+### Issue 2 : Can't launch my own app with Appium
