@@ -54,4 +54,5 @@ _NOTE_ :
 
 Added this line to capabilities but still did not work :
 "forceMjsonwp = true"
-This forces it to use an MJSONWP session so that it will be compatible with Appium Desktop.]
+
+// This forces it to use an MJSONWP session so that it will be compatible with Appium Desktop.
