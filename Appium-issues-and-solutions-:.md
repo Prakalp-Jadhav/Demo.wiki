@@ -1,4 +1,4 @@
-# Issue 1 : Failed to create WDA session. Retrying
+### # Issue 1 : Failed to create WDA session. Retrying
 **Solution 1:**
 
 Update the Driver 
