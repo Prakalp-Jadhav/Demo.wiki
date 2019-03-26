@@ -48,7 +48,7 @@ Refer this : https://github.com/appium/appium/issues/6377
 
 Reference link for solution :
 1. github.com/appium/appium-desktop/issues/308
-2. github.com/appium/appium-desktop/issues/536 [
+2. github.com/appium/appium-desktop/issues/536
 
 _NOTE_ : 
 
