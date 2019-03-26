@@ -41,3 +41,5 @@ exports.ios91 =
   app: undefined // will be set later
 
 };
+
+Refer this : https://github.com/appium/appium/issues/6377
