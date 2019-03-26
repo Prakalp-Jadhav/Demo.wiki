@@ -23,6 +23,7 @@ Solution :
 
 Trying to run my app on an iPhone 5 Simulator:
 exports.ios91 = 
+
 {
 
   browserName: '',
