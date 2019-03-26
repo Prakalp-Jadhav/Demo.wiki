@@ -48,5 +48,9 @@ Refer this : https://github.com/appium/appium/issues/6377
 
 Reference link for solution :
 1. github.com/appium/appium-desktop/issues/308
-2. github.com/appium/appium-desktop/issues/536 [added this line to capabilities "forceMjsonwp = true"
-This forces it to use an MJSONWP session so that it will be compatible with Appium Desktop.] - But did not work
+2. github.com/appium/appium-desktop/issues/536 [
+
+_NOTE_ : 
+Added this line to capabilities but still did not work :
+"forceMjsonwp = true"
+This forces it to use an MJSONWP session so that it will be compatible with Appium Desktop.]
