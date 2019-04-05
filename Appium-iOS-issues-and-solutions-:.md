@@ -56,3 +56,6 @@ Added this line to capabilities but still did not work :
 "forceMjsonwp = true"
 
 // This forces it to use an MJSONWP session so that it will be compatible with Appium Desktop.
+
+### Best Practice :
+Prefer adding maven dependencies over JAR files to the Project as they can be easily committed to the Git and fetched to another machine later on.
